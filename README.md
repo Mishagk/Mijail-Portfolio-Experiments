@@ -8,7 +8,7 @@ Data scientist with 7+ years of experience across mining, forestry, banking and 
 
 This portfolio collects personal experiments: short research cycles followed by prototypes that show how a method works, its assumptions and how to validate it.
 
-> **Data:** public, academic or synthetic datasets only.
+> **Data:** public, academic or synthetic datasets only for personal learning and experiments.
 
 ## Projects
 
