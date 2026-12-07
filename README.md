@@ -4,7 +4,7 @@ Prototypes for open problems in data science, machine learning and AI.
 
 **Portfolio page:** https://mishagk.github.io/Mijail-Portfolio-Experiments/
 
-Data scientist with 7+ years of experience across mining, forestry, banking and payments, retail e-commerce and technology, working with machine learning, deep learning, mathematical optimization, generative AI, cloud, data engineering and MLOps. Master's in Data Science from UT Austin; Master's in Artificial Intelligence in progress at UT Austin.
+Data scientist with 7+ years of experience across mining, forestry, banking and payments, retail e-commerce and technology, working with machine learning, deep learning, mathematical optimization, generative AI, cloud, data engineering and MLOps
 
 This portfolio collects personal experiments: short research cycles followed by prototypes that show how a method works, its assumptions and how to validate it.
 
