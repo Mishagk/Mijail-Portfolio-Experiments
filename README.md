@@ -16,8 +16,8 @@ This portfolio collects personal experiments: short research cycles followed by 
 
 | Area | Project | Page |
 | --- | --- | --- |
-| AI-assisted product prototypes | [Mining processing analytics](https://github.com/Mishagk/Mining-Prototype) | [View](https://mishagk.github.io/Mining-Prototype/) |
-| AI-assisted product prototypes | [MLOps platform](https://github.com/Mishagk/MLOps-Prototype) | [View](https://mishagk.github.io/MLOps-Prototype/) |
+| AI-assisted product prototypes | [Mining processing analytics](https://github.com/Mishagk/Mining-Prototype-Demo) | [View](https://mishagk.github.io/Mining-Prototype-Demo/) |
+| AI-assisted product prototypes | [MLOps platform](https://github.com/Mishagk/MLOps-Prototype-Demo) | [View](https://mishagk.github.io/MLOps-Prototype-Demo/) |
 | Generative AI and LLMs | [Classical ML vs fine-tuned small LLMs](https://github.com/Mishagk/Research-use-LLM-for-ML-approaches) | [View](https://mishagk.github.io/Research-use-LLM-for-ML-approaches/) |
 | Generative AI and LLMs | [LLM supervised fine-tuning for industry tasks](https://github.com/Mishagk/LLM-SFT-Supervised-Fine-Tuning) | [View](https://mishagk.github.io/LLM-SFT-Supervised-Fine-Tuning/) |
 | Generative AI and LLMs | [Fine-tuning methods compared](https://github.com/Mishagk/Case-Fine-Tuning) | [View](https://mishagk.github.io/Case-Fine-Tuning/) |

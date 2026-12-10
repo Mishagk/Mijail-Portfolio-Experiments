@@ -158,26 +158,28 @@ const AREAS = ['AI-assisted product prototypes', 'Generative AI and LLMs', 'Comp
 
 /* Optional one-line note shown under an area heading */
 const AREA_NOTES = {
-  'AI-assisted product prototypes': 'Full applications built with Claude Code from a human product definition. Unlike static AI demos, they load real data, train real models and keep a clear structure, tests and validation rules.',
+  'AI-assisted product prototypes': 'Full applications built with Claude Code from a human product definition. Unlike static AI demos, they load real data, train real models and keep a clear structure, tests and validation rules. Published as static snapshots; the source code is not shared.',
 };
 
 const PROJECTS = [
   {
     name: 'Mining processing analytics',
-    repo: 'Mining-Prototype',
-    page: 'https://mishagk.github.io/Mining-Prototype/',
+    repo: 'Mining-Prototype-Demo',
+    snapshot: true,
+    page: 'https://mishagk.github.io/Mining-Prototype-Demo/',
     area: 'AI-assisted product prototypes',
-    text: 'Follows a flotation plant from raw sensor data to decisions: data pipelines, alerts, trends, a silica virtual sensor explained with SHAP and a what-if on controllable variables. Works with uploaded plant data.',
-    points: ['Data pipelines and warehouse from raw plant data', 'Virtual sensor with time-ordered validation and a naive baseline to beat', 'SHAP explanations and what-if on controllable variables', 'Optional local LLM assistant'],
+    text: 'A decision board for an iron ore reverse flotation plant on a public Kaggle dataset: medallion data layers, views from process overview to detail, and an ML virtual sensor that estimates % silica between delayed lab results.',
+    points: ['Bronze, silver and gold layers with data quality traceability', 'Virtual sensor tracked against a last-lab-value baseline', 'SHAP feature impact behind each estimate'],
     tags: ['FastAPI', 'React', 'DuckDB', 'SQLMesh', 'CatBoost', 'SHAP'],
   },
   {
     name: 'MLOps platform',
-    repo: 'MLOps-Prototype',
-    page: 'https://mishagk.github.io/MLOps-Prototype/',
+    repo: 'MLOps-Prototype-Demo',
+    snapshot: true,
+    page: 'https://mishagk.github.io/MLOps-Prototype-Demo/',
     area: 'AI-assisted product prototypes',
-    text: 'Runs the full life of a model in one place: raw files to bronze, silver and gold layers, feature lab, training and comparison of model families, approval, predictions, drift monitoring and retraining. Accepts your own files.',
-    points: ['Bronze, silver and gold data layers with data contracts', 'Feature lab with leakage checks', 'Seven model families with hyperparameter search', 'Predictions, drift monitoring and scheduled retraining'],
+    text: 'One workflow for the full life of an ML model, shown with a loan default dataset: from raw files to features, model competition, registry, production inference, drift monitoring and retraining.',
+    points: ['Medallion layers, cleaning and feature creation', 'Model competition with a sealed test set until validation', 'Batch and scheduled inference with drift monitoring', 'Retraining rules: challenger vs current version'],
     tags: ['FastAPI', 'React', 'scikit-learn', 'LightGBM', 'XGBoost', 'CatBoost'],
   },
   {
@@ -258,7 +260,7 @@ document.getElementById('areas').innerHTML = order.map(area => {
         <div class="tags">${(p.tags || []).map(t => `<span class="tag">${esc(t)}</span>`).join('')}</div>
         <div class="links">
           ${p.page ? `<a href="${esc(p.page)}">View page</a>` : '<span class="soon">Page coming soon</span>'}
-          <a href="${GH + esc(p.repo)}">Code</a>
+          <a href="${GH + esc(p.repo)}">${p.snapshot ? 'Repository' : 'Code'}</a>
         </div>
       </article>`).join('')}</div>
   </div>`;
